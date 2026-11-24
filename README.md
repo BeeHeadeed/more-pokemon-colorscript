@@ -185,6 +185,7 @@ base and converted to unicode sprites using custom scripts that can be found in
 `pokemon-colorscripts` is not the exclusive nor the first program to print out
 pokemon sprites to the terminal. You can check out these really cool projects as
 well
+- [pokemon-colorscript](https://gitlab.com/phoneybadger/pokemon-colorscripts) *(original script)*
 - [pokeget](https://github.com/talwat/pokeget)
 - [pokeshell](https://github.com/acxz/pokeshell)
 - [krabby](https://github.com/yannjor/krabby)
@@ -205,6 +206,8 @@ the [Pokeshell Readme](https://github.com/acxz/pokeshell#similar-projects)
 ## Author
 Phoney badger:
 https://gitlab.com/phoneybadger
+BeeHeadeed:
+https://github.com/BeeHeadeed
 
 ## License
 The MIT License (MIT)
