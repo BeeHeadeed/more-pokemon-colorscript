@@ -1,0 +1,350 @@
+[
+  {
+    "name": "articuno",
+    "forms": ["regular", "galar"]
+  },
+  {
+    "name": "zapdos",
+    "forms": ["regular", "galar"]
+  },
+  {
+    "name": "moltres",
+    "forms": ["regular", "galar"]
+  },
+  {
+    "name": "mewtwo",
+    "forms": ["regular", "mega-x", "mega-y"]
+  },
+  {
+    "name": "mew",
+    "forms": ["regular"]
+  },
+  {
+    "name": "raikou",
+    "forms": ["regular"]
+  },
+  {
+    "name": "entei",
+    "forms": ["regular"]
+  },
+  {
+    "name": "suicune",
+    "forms": ["regular"]
+  },
+  {
+    "name": "lugia",
+    "forms": ["regular"]
+  },
+  {
+    "name": "ho-oh",
+    "forms": ["regular"]
+  },
+  {
+    "name": "celebi",
+    "forms": ["regular"]
+  },
+  {
+    "name": "regirock",
+    "forms": ["regular"]
+  },
+  {
+    "name": "regice",
+    "forms": ["regular"]
+  },
+  {
+    "name": "registeel",
+    "forms": ["regular"]
+  },
+  {
+    "name": "latias",
+    "forms": ["regular", "mega"]
+  },
+  {
+    "name": "latios",
+    "forms": ["regular", "mega"]
+  },
+  {
+    "name": "kyogre",
+    "forms": ["regular", "primal"]
+  },
+  {
+    "name": "groudon",
+    "forms": ["regular", "primal"]
+  },
+  {
+    "name": "rayquaza",
+    "forms": ["regular", "mega"]
+  },
+  {
+    "name": "jirachi",
+    "forms": ["regular"]
+  },
+  {
+    "name": "deoxys",
+    "forms": ["normal", "attack", "defense", "speed"]
+  },
+  {
+    "name": "uxie",
+    "forms": ["regular"]
+  },
+  {
+    "name": "mesprit",
+    "forms": ["regular"]
+  },
+  {
+    "name": "azelf",
+    "forms": ["regular"]
+  },
+  {
+    "name": "dialga",
+    "forms": ["regular", "origin"]
+  },
+  {
+    "name": "palkia",
+    "forms": ["regular", "origin"]
+  },
+  {
+    "name": "heatran",
+    "forms": ["regular"]
+  },
+  {
+    "name": "regigigas",
+    "forms": ["regular"]
+  },
+  {
+    "name": "giratina",
+    "forms": ["regular", "origin"]
+  },
+  {
+    "name": "cresselia",
+    "forms": ["regular"]
+  },
+  {
+    "name": "phione",
+    "forms": ["regular"]
+  },
+  {
+    "name": "manaphy",
+    "forms": ["regular"]
+  },
+  {
+    "name": "darkrai",
+    "forms": ["regular"]
+  },
+  {
+    "name": "shaymin",
+    "forms": ["regular", "sky"]
+  },
+  {
+    "name": "arceus",
+    "forms": [
+      "regular",
+      "bug",
+      "dark",
+      "dragon",
+      "electric",
+      "fairy",
+      "fighting",
+      "fire",
+      "flying",
+      "ghost",
+      "grass",
+      "ground",
+      "ice",
+      "poison",
+      "psychic",
+      "rock",
+      "steel",
+      "unknown",
+      "water"
+    ]
+  },
+  {
+    "name": "victini",
+    "forms": ["regular"]
+  },
+  {
+    "name": "cobalion",
+    "forms": ["regular"]
+  },
+  {
+    "name": "terrakion",
+    "forms": ["regular"]
+  },
+  {
+    "name": "virizion",
+    "forms": ["regular"]
+  },
+  {
+    "name": "tornadus",
+    "forms": ["incarnate", "therian"]
+  },
+  {
+    "name": "thundurus",
+    "forms": ["incarnate", "therian"]
+  },
+  {
+    "name": "reshiram",
+    "forms": ["regular"]
+  },
+  {
+    "name": "zekrom",
+    "forms": ["regular"]
+  },
+  {
+    "name": "landorus",
+    "forms": ["incarnate", "therian"]
+  },
+  {
+    "name": "kyurem",
+    "forms": ["regular", "black", "white"]
+  },
+  {
+    "name": "keldeo",
+    "forms": ["regular", "resolute"]
+  },
+  {
+    "name": "meloetta",
+    "forms": ["aria", "pirouette"]
+  },
+  {
+    "name": "xerneas",
+    "forms": ["regular", "active"]
+  },
+  {
+    "name": "yveltal",
+    "forms": ["regular"]
+  },
+  {
+    "name": "zygarde",
+    "forms": ["50%", "10%", "complete"]
+  },
+  {
+    "name": "diancie",
+    "forms": ["regular", "mega"]
+  },
+  {
+    "name": "hoopa",
+    "forms": ["confined", "unbound"]
+  },
+  {
+    "name": "volcanion",
+    "forms": ["regular"]
+  },
+  {
+    "name": "cosmog",
+    "forms": ["regular"]
+  },
+  {
+    "name": "cosmoem",
+    "forms": ["regular"]
+  },
+  {
+    "name": "solgaleo",
+    "forms": ["regular"]
+  },
+  {
+    "name": "lunala",
+    "forms": ["regular"]
+  },
+  {
+    "name": "tapu-koko",
+    "forms": ["regular"]
+  },
+  {
+    "name": "tapu-lele",
+    "forms": ["regular"]
+  },
+  {
+    "name": "tapu-bulu",
+    "forms": ["regular"]
+  },
+  {
+    "name": "tapu-fini",
+    "forms": ["regular"]
+  },
+  {
+    "name": "necrozma",
+    "forms": ["regular", "dusk", "dawn"]
+  },
+  {
+    "name": "zacian",
+    "forms": ["regular", "crowned"]
+  },
+  {
+    "name": "zamazenta",
+    "forms": ["regular", "crowned"]
+  },
+  {
+    "name": "eternatus",
+    "forms": ["regular", "eternamax"]
+  },
+  {
+    "name": "urshifu",
+    "forms": ["single-strike", "rapid-strike"]
+  },
+  {
+    "name": "regieleki",
+    "forms": ["regular"]
+  },
+  {
+    "name": "regidrago",
+    "forms": ["regular"]
+  },
+  {
+    "name": "calyrex",
+    "forms": ["ice-rider", "shadow-rider"]
+  },
+  {
+    "name": "enamorus",
+    "forms": ["incarnate", "therian"]
+  },
+  {
+    "name": "wo-chien",
+    "forms": ["regular"]
+  },
+  {
+    "name": "chien-pao",
+    "forms": ["regular"]
+  },
+  {
+    "name": "ting-lu",
+    "forms": ["regular"]
+  },
+  {
+    "name": "chi-yu",
+    "forms": ["regular"]
+  },
+  {
+    "name": "koraidon",
+    "forms": ["regular"]
+  },
+  {
+    "name": "miraidon",
+    "forms": ["regular"]
+  },
+  {
+    "name": "okidogi",
+    "forms": ["regular"]
+  },
+  {
+    "name": "munkidori",
+    "forms": ["regular"]
+  },
+  {
+    "name": "fezandipiti",
+    "forms": ["regular"]
+  },
+  {
+    "name": "ogerpon",
+    "forms": ["regular", "teal", "wellspring", "hearthflame", "cornerstone"]
+  },
+  {
+    "name": "terapagos",
+    "forms": ["regular"]
+  },
+  {
+    "name": "pecharunt",
+    "forms": ["regular"]
+  }
+]
