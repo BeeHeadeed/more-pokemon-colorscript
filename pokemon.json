@@ -159,6 +159,7 @@
     "name": "pikachu",
     "forms": [
       "regular",
+      "female",
       "alola-cap",
       "belle",
       "cosplay",
@@ -174,7 +175,16 @@
       "sinnoh-cap",
       "starter",
       "unova-cap",
-      "world-cap"
+      "world-cap",
+      "alola-cap-female",
+      "hoenn-cap-female",
+      "kalos-cap-female",
+      "original-cap-female",
+      "partner-cap-female",
+      "sinnoh-cap-female",
+      "starter-female",
+      "unova-cap-female",
+      "world-cap-female"
     ]
   },
   {
@@ -1321,7 +1331,8 @@
   {
     "name": "wobbuffet",
     "forms": [
-      "regular"
+      "regular",
+      "female"
     ]
   },
   {
@@ -2854,13 +2865,15 @@
   {
     "name": "hippopotas",
     "forms": [
-      "regular"
+      "regular",
+      "female"
     ]
   },
   {
     "name": "hippowdon",
     "forms": [
-      "regular"
+      "regular",
+      "female"
     ]
   },
   {
@@ -3316,7 +3329,8 @@
   {
     "name": "unfezant",
     "forms": [
-      "regular"
+      "regular",
+      "female"
     ]
   },
   {
@@ -3761,13 +3775,15 @@
   {
     "name": "frillish",
     "forms": [
-      "regular"
+      "regular",
+      "female"
     ]
   },
   {
     "name": "jellicent",
     "forms": [
-      "regular"
+      "regular",
+      "female"
     ]
   },
   {
@@ -4250,7 +4266,8 @@
   {
     "name": "pyroar",
     "forms": [
-      "regular"
+      "regular",
+      "female"
     ]
   },
   {
@@ -4332,7 +4349,8 @@
   {
     "name": "meowstic",
     "forms": [
-      "regular"
+      "regular",
+      "female"
     ]
   },
   {
@@ -5667,7 +5685,8 @@
   {
     "name": "indeedee",
     "forms": [
-      "regular"
+      "regular",
+      "female"
     ]
   },
   {
@@ -5836,7 +5855,8 @@
   {
     "name": "basculegion",
     "forms": [
-      "regular"
+      "regular",
+      "female"
     ]
   },
   {

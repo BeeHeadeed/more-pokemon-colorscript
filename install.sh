@@ -2,10 +2,23 @@
 
 # A basic install script for pokemon-colorscripts
 
-INSTALL_DIR='/usr/local/opt'
-BIN_DIR='/usr/local/bin'
+if [ $1 = "--help" ]; then
+  echo "Usage: install.sh [INSTALL_DIR] [BIN_DIR]"
+  echo "INSTALL_DIR: The directory where the pokemon-colorscripts will be installed (default: /usr/local/opt)"
+  echo "BIN_DIR: The directory where the symlink to the pokemon-colorscripts.py will be created (default: /usr/local/bin)"
+  exit 0
+fi
 
-# deleting directory if it already exists
+INSTALL_DIR=$1
+if [ -z "$INSTALL_DIR" ]; then
+  INSTALL_DIR='/usr/local/opt'
+fi
+BIN_DIR=$2
+if [ -z "$BIN_DIR" ]; then
+  BIN_DIR='/usr/local/bin'
+fi
+
+deleting directory if it already exists
 rm -rf "$INSTALL_DIR/pokemon-colorscripts" || return 1
 
 # making the necessary folder structure
