@@ -18,7 +18,7 @@ if [ -z "$BIN_DIR" ]; then
   BIN_DIR='/usr/local/bin'
 fi
 
-deleting directory if it already exists
+# deleting directory if it already exists
 rm -rf "$INSTALL_DIR/pokemon-colorscripts" || return 1
 
 # making the necessary folder structure
