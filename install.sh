@@ -26,10 +26,10 @@ mkdir -p $INSTALL_DIR/pokemon-colorscripts || return 1
 mkdir -p $BIN_DIR || return 1
 
 # moving all the files to appropriate locations
-cp -rf colorscripts $INSTALL_DIR/pokemon-colorscripts
-cp pokemon-colorscripts.py $INSTALL_DIR/pokemon-colorscripts
-cp pokemon.json $INSTALL_DIR/pokemon-colorscripts
-cp legendaries.json $INSTALL_DIR/pokemon-colorscripts
+cp -rf colorscripts $INSTALL_DIR/pokemon-colorscripts || return 1
+cp ./pokemon-colorscripts.py $INSTALL_DIR/pokemon-colorscripts || return 1
+cp ./pokemon.json $INSTALL_DIR/pokemon-colorscripts || return 1
+cp ./legendaries.json $INSTALL_DIR/pokemon-colorscripts || return 1
 
 # create symlink in bin directory
 rm -rf "$BIN_DIR/pokemon-colorscripts" || return 1
